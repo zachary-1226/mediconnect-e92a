@@ -1,0 +1,15 @@
+[project]
+name = "mediconnect-e92a"
+version = "1.0.0"
+description = "A modern local pharmacy and stock management service"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "Django>=4.0"
+]
+
+[project.scripts]
+start = "python run_service.py runserver"
